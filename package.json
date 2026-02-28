@@ -6,7 +6,9 @@
   "scripts": {
     "build": "node esbuild.config.mjs",
     "watch": "node esbuild.config.mjs --watch",
-    "clean": "rm -rf BP/scripts"
+    "clean": "node -e \"require('fs').rmSync('BP/scripts',{recursive:true,force:true})\"",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "deploy:watch": "npm run watch & node scripts/deploy.mjs --watch"
   },
   "devDependencies": {
     "@minecraft/server": "^2.5.0",
