@@ -1,9 +1,4 @@
-import { world, system } from "@minecraft/server";
-
-// ワールド初期化時に実行
-world.afterEvents.worldInitialize.subscribe(() => {
-  world.sendMessage("§a[BEADON]§r アドオンが読み込まれました！");
-});
+import { world } from "@minecraft/server";
 
 // プレイヤー参加時に実行
 world.afterEvents.playerSpawn.subscribe((event) => {
