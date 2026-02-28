@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "BEADON BP",
+    "description": "BEADON Behavior Pack",
+    "uuid": "f67f7feb-96d8-442f-b14f-b7d0a7db5aed",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Behavior data",
+      "type": "data",
+      "uuid": "d25c2f1e-ae61-4de0-ab60-7caa36d273eb",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "Script module",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "db55b7bd-8872-42b8-a8eb-f15ca6678bb4",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bf800243-79fc-45bd-bcc1-57397284400a",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.5.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

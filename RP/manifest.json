@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "BEADON RP",
+    "description": "BEADON Resource Pack",
+    "uuid": "bf800243-79fc-45bd-bcc1-57397284400a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Resource data",
+      "type": "resources",
+      "uuid": "11dcd4b4-9bb1-4daa-b650-67f4bac35c82",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "f67f7feb-96d8-442f-b14f-b7d0a7db5aed",
+      "version": [1, 0, 0]
+    }
+  ]
+}

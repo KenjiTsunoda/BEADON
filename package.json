@@ -1,0 +1,17 @@
+{
+  "name": "beadon",
+  "version": "1.0.0",
+  "description": "BEADON - Minecraft Bedrock Edition Addon",
+  "private": true,
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "clean": "rm -rf BP/scripts"
+  },
+  "devDependencies": {
+    "@minecraft/server": "^2.5.0",
+    "@minecraft/server-ui": "^2.0.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  }
+}

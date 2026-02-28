@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+BP/scripts/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# npm
+package-lock.json
